@@ -40,8 +40,8 @@ To write a Java program to calculate and print the area of a circle by defining 
  ```
 /*
 Program to implement a variable and operators using Java
-Developed by: BARANIKUMAR S
-RegisterNumber: 212224060038
+Developed by: RAIHAAN AHMED R 
+RegisterNumber: 212224040260
 */
 ```
 
